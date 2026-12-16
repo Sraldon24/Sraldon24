@@ -2,7 +2,7 @@
 
 I study Software Engineering at **Concordia University** in Montréal (BEng, expected 2029). I build backend services, test machine learning systems and work on routing algorithms in C++. I’m looking for a **Summer 2027 software engineering internship**.
 
-[Portfolio](https://portfolio.sraldon.work/en/) · [LinkedIn](https://www.linkedin.com/in/amir-ghadimi04) · [Email](mailto:sraldon24@gmail.com) · [Try SOEN Compass without an account](https://compasssoen1.up.railway.app/demo)
+[Portfolio](https://portfolio.sraldon.work/en/) · [Résumé (PDF)](https://portfolio.sraldon.work/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/amir-ghadimi04) · [Email](mailto:sraldon24@gmail.com)
 
 ## Applied AI research
 
@@ -17,8 +17,8 @@ What happens when an AI system makes a failing test pass by relaxing the rule? I
 
 | Project | What I built |
 | --- | --- |
-| [SOEN Compass](https://github.com/Sraldon24/CompassSoenDemo) | A degree planner that checks prerequisites and credit loads, with an AI adviser backed by course data. [Explore a sample plan](https://compasssoen1.up.railway.app/demo) |
-| [Smart Mobility Simulator](https://github.com/Sraldon24/smart-mobility-simulator) | A C++20 simulator that compares A* and Dijkstra on Montréal streets and models how traffic changes travel time. [Benchmarks](https://github.com/Sraldon24/smart-mobility-simulator/blob/main/docs/performance.md) |
+| [SOEN Compass](https://github.com/Sraldon24/CompassSoenDemo) | A degree planner that checks prerequisites and credit loads, with an AI adviser backed by course data. [Try the demo without an account](https://compasssoen1.up.railway.app/demo) |
+| [Smart Mobility Simulator](https://github.com/Sraldon24/smart-mobility-simulator) | I compared A* and Dijkstra in C++20. On one 3.22 km Montréal route, A* explored **39% fewer nodes** for the same estimated travel time. [Live demo](https://frontend-production-cbf9.up.railway.app/) · [Benchmarks](https://github.com/Sraldon24/smart-mobility-simulator/blob/main/docs/performance.md) |
 | [TimmyTutorials](https://github.com/JeremyNRoos/TimmyTutorials) | Our four-person team built a voice-enabled AI coding tutor in 10 hours and won **Best Overall Project** at Champlain Code Quest. [Devpost](https://devpost.com/software/timmytutorials) |
 | [FlowerShopMS](https://github.com/Sraldon24/FlowerShopMS) | Five Spring Boot services behind an API gateway, with MongoDB, MySQL and PostgreSQL running in Docker Compose. |
 | [Portfolio](https://github.com/Sraldon24/Portfolio) | A bilingual Django site with editable content, Redis caching and Docker deployment. [Live site](https://portfolio.sraldon.work/en/) |
