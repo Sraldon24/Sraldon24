@@ -1,33 +1,38 @@
-# Hi, I'm Amir 👋
+# Hi, I’m Amir Ghadimi
 
-**Software Engineering student at Concordia University**  
-Interested in backend development, full-stack applications, and applied AI.
+I study Software Engineering at **Concordia University** in Montréal (BEng, expected 2029). I build backend services, test machine learning systems and work on routing algorithms in C++. I’m looking for a **Summer 2027 software engineering internship**.
 
-[Portfolio](https://portfolio.sraldon.work/en/) · [LinkedIn](https://www.linkedin.com/in/amir-ghadimi04) · [Email](mailto:sraldon24@gmail.com)
+[Portfolio](https://portfolio.sraldon.work/en/) · [LinkedIn](https://www.linkedin.com/in/amir-ghadimi04) · [Email](mailto:sraldon24@gmail.com) · [Try SOEN Compass without an account](https://compasssoen1.up.railway.app/demo)
 
-### Featured research
+## Applied AI research
 
-**[VerifIA](https://github.com/VerifIA/verifia) · AI Research Intern**  
-Polytechnique Montréal, SWAT Lab · March to May 2026
+**[VerifIA](https://github.com/VerifIA/verifia) · AI Research Intern, Polytechnique Montréal, SWAT Lab**  
+March – May 2026
 
-I designed **16 safeguards** to keep AI-generated rule changes from masking test failures. I benchmarked the verification and repair workflow on **7 TabArena datasets** using scikit-learn and AutoGluon.
+What happens when an AI system makes a failing test pass by relaxing the rule? I designed **16 safeguards** to catch those edits and benchmarked the verification and repair workflow on **7 TabArena datasets** with scikit-learn and AutoGluon.
 
-[Read the case study](https://github.com/Sraldon24/Sraldon24/blob/main/VerifIA.md) · [One-page PDF](https://github.com/Sraldon24/Sraldon24/blob/main/Amir_Ghadimi_VerifIA.pdf) · [Framework documentation](https://docs.verifia.ca/)
+[Read my case study](https://github.com/Sraldon24/Sraldon24/blob/main/VerifIA.md) · [One-page PDF](https://github.com/Sraldon24/Sraldon24/blob/main/Amir_Ghadimi_VerifIA.pdf) · [Framework documentation](https://docs.verifia.ca/)
 
-### Featured projects
+## Selected projects
 
-- 🧭 **[SOEN Compass](https://github.com/Sraldon24/CompassSoenDemo)** — AI-powered degree planner with Next.js, TypeScript, PostgreSQL/pgvector, RAG, and automated tests. [Live demo](https://compasssoen1.up.railway.app/demo)
-- 🌸 **[FlowerShopMS](https://github.com/Sraldon24/FlowerShopMS)** — Java/Spring Boot microservices with REST APIs, multiple databases, Docker, and testing.
-- 🌐 **[Portfolio](https://github.com/Sraldon24/Portfolio)** — Bilingual Django application with admin tools, Redis caching, and Docker. [Live site](https://portfolio.sraldon.work/en/)
+| Project | What I built |
+| --- | --- |
+| [SOEN Compass](https://github.com/Sraldon24/CompassSoenDemo) | A degree planner that checks prerequisites and credit loads, with an AI adviser backed by course data. [Explore a sample plan](https://compasssoen1.up.railway.app/demo) |
+| [Smart Mobility Simulator](https://github.com/Sraldon24/smart-mobility-simulator) | A C++20 simulator that compares A* and Dijkstra on Montréal streets and models how traffic changes travel time. [Benchmarks](https://github.com/Sraldon24/smart-mobility-simulator/blob/main/docs/performance.md) |
+| [TimmyTutorials](https://github.com/JeremyNRoos/TimmyTutorials) | Our four-person team built a voice-enabled AI coding tutor in 10 hours and won **Best Overall Project** at Champlain Code Quest. [Devpost](https://devpost.com/software/timmytutorials) |
+| [FlowerShopMS](https://github.com/Sraldon24/FlowerShopMS) | Five Spring Boot services behind an API gateway, with MongoDB, MySQL and PostgreSQL running in Docker Compose. |
+| [Portfolio](https://github.com/Sraldon24/Portfolio) | A bilingual Django site with editable content, Redis caching and Docker deployment. [Live site](https://portfolio.sraldon.work/en/) |
 
-### Tech stack
+## Team contributions
 
-**Languages:** Java · Python · TypeScript/JavaScript · C# · SQL  
-**Development:** Spring Boot · React · Django · Next.js · REST APIs  
-**Infrastructure:** Docker · PostgreSQL · Redis · Linux · GitHub Actions  
-**AI/ML:** LLMs · RAG · LangGraph · scikit-learn
+**[CourtierPro](https://github.com/CourtierPro/CourtierPro) · [20 merged pull requests](https://github.com/CourtierPro/CourtierPro/pulls?q=is%3Apr+is%3Amerged+author%3ASraldon24)**  
+I worked on the buyer and seller transaction workflows in Spring Boot and React. [Closing transactions and handling concurrent edits](https://github.com/CourtierPro/CourtierPro/pull/61) · [Weekly broker digest](https://github.com/CourtierPro/CourtierPro/pull/111)
 
-### Experience
+**[Champlain Pet Clinic](https://github.com/cgerard321/champlain_petclinic) · [7 merged pull requests](https://github.com/cgerard321/champlain_petclinic/pulls?q=is%3Apr+is%3Amerged+author%3ASraldon24)**  
+I worked on customer payments and billing across the gateway, service and React interface. [Payment fix](https://github.com/cgerard321/champlain_petclinic/pull/1331) · [Printable PDF receipts and tests](https://github.com/cgerard321/champlain_petclinic/pull/1357)
 
-- **Programming Peer Tutor, Champlain College** — Debugging and programming fundamentals.
-- **Hackathon winner** — Best Overall Project, Champlain Code Quest (TimmyTutorials).
+## Tools and teaching
+
+I work with Java, Python, C++, TypeScript, JavaScript, C# and SQL. My projects use Spring Boot, React, Next.js, Django, PostgreSQL, Docker, Linux and GitHub Actions.
+
+As a programming peer tutor at Champlain College Saint-Lambert, I spent over 20 hours helping first-year students debug programs and break problems into smaller steps.
