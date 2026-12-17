@@ -17,8 +17,8 @@ What happens when an AI system makes a failing test pass by relaxing the rule? I
 
 | Project | What I built |
 | --- | --- |
-| [SOEN Compass](https://github.com/Sraldon24/CompassSoenDemo) | A degree planner that checks prerequisites and credit loads, with an AI adviser backed by course data. [Try the demo without an account](https://compasssoen1.up.railway.app/demo) |
-| [Smart Mobility Simulator](https://github.com/Sraldon24/smart-mobility-simulator) | I compared A* and Dijkstra in C++20. On one 3.22 km Montréal route, A* explored **39% fewer nodes** for the same estimated travel time. [Live demo](https://frontend-production-cbf9.up.railway.app/) · [Benchmarks](https://github.com/Sraldon24/smart-mobility-simulator/blob/main/docs/performance.md) |
+| [SOEN Compass](https://github.com/Sraldon24/CompassSoenDemo) | A Next.js degree planner with an AI adviser. Choose **Try a conflict** in the [demo](https://compasssoen1.up.railway.app/demo). The planner checks **81 possible schedules** for the sample courses to find a fix with the fewest moves. |
+| [Smart Mobility Simulator](https://github.com/Sraldon24/smart-mobility-simulator) | [Replay A\* and Dijkstra side by side](https://frontend-production-cbf9.up.railway.app/) in my C++20 traffic simulator. On one 3.22 km Montréal trip, A\* checked **39% fewer intersections** and found the same route. [Benchmarks](https://github.com/Sraldon24/smart-mobility-simulator/blob/main/docs/performance.md) |
 | [TimmyTutorials](https://github.com/JeremyNRoos/TimmyTutorials) | Our four-person team built a voice-enabled AI coding tutor in 10 hours and won **Best Overall Project** at Champlain Code Quest. [Devpost](https://devpost.com/software/timmytutorials) |
 | [FlowerShopMS](https://github.com/Sraldon24/FlowerShopMS) | Five Spring Boot services behind an API gateway, with MongoDB, MySQL and PostgreSQL running in Docker Compose. |
 | [Portfolio](https://github.com/Sraldon24/Portfolio) | A bilingual Django site with editable content, Redis caching and Docker deployment. [Live site](https://portfolio.sraldon.work/en/) |
